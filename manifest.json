@@ -1,0 +1,9 @@
+{
+  "id": "dither",
+  "name": "Dither",
+  "version": "0.1.0",
+  "minAppVersion": "1.4.0",
+  "description": "Dither images in your vault: 1-bit, gray, 8-color, 16-color or custom palettes, with Floyd–Steinberg, Atkinson and ordered (Bayer) dithering.",
+  "author": "me",
+  "isDesktopOnly": false
+}

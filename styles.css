@@ -1,0 +1,37 @@
+.dither-modal {
+  width: min(760px, 95vw);
+}
+.dither-preview {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-sizing: border-box;
+  height: 40vh;
+  overflow: hidden;
+  background: var(--background-secondary);
+  border: 1px solid var(--background-modifier-border);
+  padding: 8px;
+  margin-bottom: 6px;
+}
+.dither-preview canvas {
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: 100%;
+  image-rendering: pixelated;
+}
+.dither-info {
+  font-size: var(--font-ui-smaller);
+  color: var(--text-muted);
+  margin-bottom: 8px;
+}
+.dither-info > div {
+  min-height: 1.6em;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.dither-num {
+  width: 76px;
+  text-align: right;
+}

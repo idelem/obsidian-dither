@@ -1,0 +1,11 @@
+{
+  "preset": "ega16",
+  "custom": "#1a1a1a #f2ead3",
+  "algo": "fs",
+  "space": "rgblab",
+  "serpentine": true,
+  "pixel": 1,
+  "maxWidth": 1200,
+  "brightness": 6,
+  "contrast": 45
+}
